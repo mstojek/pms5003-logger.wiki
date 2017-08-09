@@ -94,7 +94,7 @@ optional arguments:
 osmc@osmc:~/git/pms5003-logger$
 ```
 
-*Tryb jednorazowego pomiaru - pomiary wypisywane na ekran:*
+*Tryb jednorazowego pomiaru - pomiar wypisywany na ekran:*
 ```
 osmc@osmc:~/git/pms5003-logger$ ./pmlog.py oneshot -h
 usage: pmlog.py oneshot [-h]
