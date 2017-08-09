@@ -14,9 +14,9 @@ Czujnik podłączamy do Raspberry zgodnie ze schematem:
 
 Ja pin RESET(6) zostawiłem niepodłączony. Pin SET(3) podłączyłem pod GPIO24.
 
-Dokumentację czujnika PMS5003 można znaleźć na stronie elty.pl:  
-[plantower-pms5003-manual_v2-3.pdf] (https://elty.pl/upload/download/plantower-pms5003-manual_v2-3.pdf)  
-[PMS5003_LOGOELE.pdf] (https://elty.pl/upload/download/PMS5003_LOGOELE.pdf)  
+Dokumentację czujnika PMS5003 można znaleźć na stronie [elty.pl](https://elty.pl/pl/p/PMS5003-czujnik-pylu%2C-jakosci-powietrza-wspolczynnik-PM1.0-PM2.5-PM10/1928):  
+[plantower-pms5003-manual_v2-3.pdf](https://elty.pl/upload/download/plantower-pms5003-manual_v2-3.pdf)  
+[PMS5003_LOGOELE.pdf](https://elty.pl/upload/download/PMS5003_LOGOELE.pdf)  
 
   
 ## OPROGRAMOWANIE
@@ -31,7 +31,7 @@ Może też być konieczne właściwe skonfigurowanie portu szeregowego na Raspbe
 W Domoticz dodajemy wirtualne sensory typu "Custom" - dla poziomu pyłu PM1.0, PM2,5, PM10. 
 Warto tez dodać kolejne trzy sensory typu "Percentage" które pokażą nam procentowo poziom zanieczyszczenia. Notujemy identyfikatory IDX tych sensorów.
 
-Kopiujemy program pms5003-logger a dokładniej plik pmlog.py. Możemy go ściągnąć z Githuba: https://github.com/mstojek/pms5003-logger/blob/master/pmlog.py
+Kopiujemy program pms5003-logger a dokładniej plik [pmlog.py](https://github.com/mstojek/pms5003-logger/blob/master/pmlog.py). Możemy go ściągnąć z Githuba: https://github.com/mstojek/pms5003-logger/blob/master/pmlog.py
 
 Do Crontaba dodajemy wpis który co X minut (tutaj 30) zmierzy poziom zanieczyszczenia i zaraportuje do Domoticza:
 ```
