@@ -119,7 +119,7 @@ optional arguments:
   -h, --help            show this help message and exit
   -ip IP_ADDRESS, --ip_address IP_ADDRESS
                         IP address of domoticz server
-  -p PORT, --port PORT  Port of domoticz server
+  -p PORT, --domoticz-port PORT  Port of domoticz server
   -m {oneshot,monitor}, --mode {oneshot,monitor}
                         Monitor or oneshot mode
   --measure-period MEASURE_PERIOD
