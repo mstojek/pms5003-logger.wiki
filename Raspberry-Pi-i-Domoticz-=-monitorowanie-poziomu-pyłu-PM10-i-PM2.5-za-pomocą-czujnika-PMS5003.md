@@ -31,7 +31,7 @@ Może też być konieczne właściwe skonfigurowanie portu szeregowego na Raspbe
 W Domoticz dodajemy wirtualne sensory typu "Custom" - dla poziomu pyłu PM1.0, PM2,5, PM10. 
 Warto tez dodać kolejne trzy sensory typu "Percentage" które pokażą nam procentowo poziom zanieczyszczenia. Notujemy identyfikatory IDX tych sensorów.
 
-Kopiujemy program pms5003-logger a dokładniej plik [pmlog.py](https://github.com/mstojek/pms5003-logger/blob/master/pmlog.py). Możemy go ściągnąć z Githuba: https://github.com/mstojek/pms5003-logger/blob/master/pmlog.py
+Kopiujemy program pms5003-logger a dokładniej plik [pmlog.py](https://github.com/mstojek/pms5003-logger/blob/master/pmlog.py). Możemy go ściągnąć z Githuba: https://github.com/mstojek/pms5003-logger/
 
 Do Crontaba dodajemy wpis który co X minut (tutaj 30) zmierzy poziom zanieczyszczenia i zaraportuje do Domoticza:
 ```
@@ -42,13 +42,13 @@ W przykładzie powyżej robimy pomiar co 30 minut. W przypadku Raspberry pi mode
   
 ## WYNIKI
 
-Wyniki pomiarów można zobaczyć poniżej:
+Wyniki pomiarów można zobaczyć poniżej:  
 ![Dashboard](https://github.com/mstojek/pms5003-logger/blob/master/Images/1.png "Dashboard")
 
-PM 2.5 (24 godziny)
+PM 2.5  
 ![PM2.5](https://github.com/mstojek/pms5003-logger/blob/master/Images/2.png "PM2.5")
 
-PM10 (24 godziny)
+PM10  
 ![PM10](https://github.com/mstojek/pms5003-logger/blob/master/Images/3.png "PM10")
 
 Jak widać rozrzut jest spory - niestety ten czujnik w zakresie do 100 ug/m3 ma błąd pomiaru na poziomie +-10ug/m3. Potem jest +-10% wyniku. Do dokładnych pomiarów nie nadaje się, ale do oceny czy jest dobrze, źle, czy bardzo źle ta dokładność jest wystarczająca.  
