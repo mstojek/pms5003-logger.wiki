@@ -1,4 +1,4 @@
-Instrukcja wykonania urządzenia monitorującego poziom pyłu w oparciu o Raspberry pi i czujnik PMS5003.
+Instrukcja wykonania urządzenia monitorującego poziom pyłu w oparciu o Raspberry pi, czujnik PMS5003 i Domoticz.
 
 Do zrobienia takiego urządzenia potrzebujemy:
 1. Raspberry pi
