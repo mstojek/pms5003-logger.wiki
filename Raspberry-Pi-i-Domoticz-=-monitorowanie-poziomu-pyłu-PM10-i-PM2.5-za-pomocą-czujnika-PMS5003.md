@@ -3,7 +3,9 @@ Instrukcja wykonania urządzenia monitorującego poziom pyłu w oparciu o Raspbe
 Do zrobienia takiego urządzenia potrzebujemy:
 1. Raspberry pi
 2. Czujnik pyłu PMS5003: https://pl.aliexpress.com/item/PLANTOWER-PM2-5-SENSOR-laser-dust-sensor-G5-PMS5003-High-precision-laser-dust-concentration-sensor-digital/32618735056.html?spm=a2g0s.9042311.0.0.oqLEmn
-3. Kabelki połączeniowe: https://pl.aliexpress.com/item/10-Set-1-25mm-Pitch-Male-Connector-Wire-15CM-Long-28AWG-2-3-4-5-6/32787305004.html?spm=a2g0s.9042311.0.0.oqLEmn lub https://pl.aliexpress.com/item/10-Set-1-25mm-Pitch-Male-Connector-Wire-15CM-Long-28AWG-2-3-4-5-6/32788088544.html?spm=a2g0s.9042311.0.0.oqLEmn
+3. Kabelki połączeniowe: https://pl.aliexpress.com/item/10-Set-1-25mm-Pitch-Male-Connector-Wire-15CM-Long-28AWG-2-3-4-5-6/32787305004.html?spm=a2g0s.9042311.0.0.oqLEmn  
+lub  
+https://pl.aliexpress.com/item/10-Set-1-25mm-Pitch-Male-Connector-Wire-15CM-Long-28AWG-2-3-4-5-6/32788088544.html?spm=a2g0s.9042311.0.0.oqLEmn
 4. Rezystor 10k  
 
   
