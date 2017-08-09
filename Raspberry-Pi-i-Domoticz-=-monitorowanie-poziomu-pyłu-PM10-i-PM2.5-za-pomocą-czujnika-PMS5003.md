@@ -35,9 +35,9 @@ Kopiujemy program pms5003-logger a dokładniej plik [pmlog.py](https://github.co
 
 Do Crontaba dodajemy wpis który co X minut (tutaj 30) zmierzy poziom zanieczyszczenia i zaraportuje do Domoticza:
 ```
-*/30 * * * * sudo /usr/bin/python /opt/domoticz/scripts/pmlog.py  -p /dev/ttyAMA0 --enable-pin 24 --warmup-time 35 domoticz -ip 192.168.1.1 -p 8080 -m oneshot --pm_1_idx 10 --pm_25_idx 11 --pm_10_idx 12 --pm_1_percent_idx 13 --pm_25_percent_idx 14 --pm_10_percent_idx 15
+*/30 * * * * sudo /usr/bin/python /opt/domoticz/scripts/pmlog.py  -p /dev/ttyAMA0 --enable-pin 24 --warmup-time 35 domoticz -ip 127.0.0.1 -p 8080 -m oneshot --pm_1_idx 10 --pm_25_idx 11 --pm_10_idx 12 --pm_1_percent_idx 13 --pm_25_percent_idx 14 --pm_10_percent_idx 15
 ```
-W przykładzie powyżej robimy pomiar co 30 minut. W przypadku Raspberry pi model B dane czytamy z portu szeregowego /dev/ttyAMA0. Pin SET podłączony jest do GPIO24. Dajemy czujnikowi pyłu 35 sekund na "rozgrzanie się" (instrukcja zaleca minimum 30). Domoticz ma adres ip 192.168.1.1 i nasłuchuje na porcie 8080. Opcja oneshot oznacza ze zrobimy tylko jeden pomiar i go zaraportujemy (mozemy tez dać tryb monitor - raportowac wyniki co określony czas). Wyniki pomiarów zostaną zaraportowane do wirtualnych sensorów o IDX od 10 do 15.  
+W przykładzie powyżej robimy pomiar co 30 minut. W przypadku Raspberry pi model B dane czytamy z portu szeregowego /dev/ttyAMA0. Pin SET podłączony jest do GPIO24. Dajemy czujnikowi pyłu 35 sekund na "rozgrzanie się" (instrukcja zaleca minimum 30). Domoticz ma adres ip 127.0.0.1 i nasłuchuje na porcie 8080. Opcja oneshot oznacza ze zrobimy tylko jeden pomiar i go zaraportujemy (mozemy tez dać tryb monitor - raportowac wyniki co określony czas). Wyniki pomiarów zostaną zaraportowane do wirtualnych sensorów o IDX od 10 do 15.  
 
   
 ## WYNIKI
