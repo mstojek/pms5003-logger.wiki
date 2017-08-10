@@ -12,7 +12,7 @@ https://pl.aliexpress.com/item/10-Set-1-25mm-Pitch-Male-Connector-Wire-15CM-Long
 ## SPRZĘT	
 
 Czujnik podłączamy do Raspberry zgodnie ze schematem:
-![Schemat](https://github.com/mstojek/pms5003-logger/blob/master/Images/0.png "Schemat")
+![Schemat](Images/0.png "Schemat")
 
 Ja pin RESET(6) zostawiłem niepodłączony. Pin SET(3) podłączyłem pod GPIO24.
 
@@ -45,13 +45,13 @@ W przykładzie powyżej robimy pomiar co 30 minut. W przypadku Raspberry pi mode
 ## WYNIKI
 
 Wyniki pomiarów można zobaczyć poniżej:  
-![Dashboard](https://github.com/mstojek/pms5003-logger/blob/master/Images/1.png "Dashboard")
+![Dashboard](Images/1.png "Dashboard")
 
 PM 2.5  
-![PM2.5](https://github.com/mstojek/pms5003-logger/blob/master/Images/2.png "PM2.5")
+![PM2.5](Images/2.png "PM2.5")
 
 PM10  
-![PM10](https://github.com/mstojek/pms5003-logger/blob/master/Images/3.png "PM10")
+![PM10](Images/3.png "PM10")
 
 Jak widać rozrzut jest spory - niestety ten czujnik w zakresie do 100 ug/m3 ma błąd pomiaru na poziomie +-10ug/m3. Potem jest +-10% wyniku. Do dokładnych pomiarów nie nadaje się, ale do oceny czy jest dobrze, źle, czy bardzo źle ta dokładność jest wystarczająca.  
 
