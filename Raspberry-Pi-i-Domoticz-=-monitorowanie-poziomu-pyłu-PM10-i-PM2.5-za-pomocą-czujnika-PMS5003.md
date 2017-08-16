@@ -74,7 +74,7 @@ positional arguments:
 
 optional arguments:
   -h, --help            show this help message and exit
-  -p PORT, --port PORT  Serial port connected to the PMS5003 sensor
+  -p PORT, --serial-port PORT  Serial port connected to the PMS5003 sensor
   --reset-pin RESET_PIN
                         GPIO number connected to the RESET signal
   --enable-pin ENABLE_PIN
@@ -119,7 +119,7 @@ usage: pmlog.py domoticz [-h] -ip IP_ADDRESS [-p PORT] [-m {oneshot,monitor}]
 
 optional arguments:
   -h, --help            show this help message and exit
-  -ip IP_ADDRESS, --ip_address IP_ADDRESS
+  -ip IP_ADDRESS, --domoticz-ip IP_ADDRESS
                         IP address of domoticz server
   -p PORT, --domoticz-port PORT  Port of domoticz server
   -m {oneshot,monitor}, --mode {oneshot,monitor}
